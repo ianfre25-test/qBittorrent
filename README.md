@@ -6,7 +6,7 @@ qBittorrent - A BitTorrent client in Qt
 ********************************
 ### Description:
 qBittorrent is a bittorrent client programmed in C++ / Qt that uses
-libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg. super cool
+libtorrent (sometimes called libtorrent-rasterbar) by Arvid Norberg. super duper cool
 
 It aims to be a good alternative to all other bittorrent clients
 out there. qBittorrent is fast, stable and provides unicode
